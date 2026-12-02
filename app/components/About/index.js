@@ -6,8 +6,8 @@ import { context } from "@react-three/fiber";
 import styles from "./About.module.scss";
 
 
-const aboutMe = "Ex IBM, Current Grad student Studying Music Tech at NYU. with a focus on Audio Production, Digital Signal Processing, and Web Development"
-const aboutMe_one = "Dapple in Music Visuals, Production, and Recording."
+const aboutMe = "Ex IBM, M.M in Music Technology at NYU. Currently a Freelance Audio Engineer Pursuing a Doctoral Degree in Music Perception"
+const aboutMe_one = "I make weird noise, quirky visuals, and work on research in crossmodal perception"
 const aboutMe_two = "「Blending beats and bytes, I craft soundscapes and digital experiences that resonate.」"
 
 
